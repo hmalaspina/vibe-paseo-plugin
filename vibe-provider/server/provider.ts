@@ -222,7 +222,8 @@ export function createVibeProvider(): ProviderRegistration {
     label: "Mistral Vibe",
     description: "The Mistral Vibe coding agent, driven natively through vibe-app-server (JSON-RPC over stdio).",
     // Path relative to the plugin folder (cf. goose-provider): the pixelated
-    // "V" of the vibe logo (mistral-vibe README), monochrome via currentColor.
+    // "M" of the Mistral logo (same artwork as Paseo's mistral-vibe catalog
+    // icon), monochrome via currentColor.
     icon: "icon.svg",
     docsUrl: "https://github.com/mistralai/mistral-vibe",
     command: ["vibe-app-server"],
