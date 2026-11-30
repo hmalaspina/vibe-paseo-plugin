@@ -1,0 +1,10 @@
+# Regenerable captures (re-run spike/vibe-spike.mjs to produce them)
+spike/transcript-*.jsonl
+
+# Node
+node_modules/
+# package-lock committed since B5 (ajv dependency of the provider — mission)
+
+# Misc
+*.log
+.DS_Store

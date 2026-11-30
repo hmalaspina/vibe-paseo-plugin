@@ -1,0 +1,11 @@
+{
+  "id": "vibe-provider",
+  "name": "Mistral Vibe provider",
+  "description": "Run Mistral Vibe coding-agent sessions natively in Paseo, over the vibe-app-server protocol.",
+  "build": [
+    ["npm", "ci"]
+  ],
+  "requirements": {
+    "paseo": ">=0.17.3"
+  }
+}
